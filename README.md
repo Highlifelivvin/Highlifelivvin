@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Dequan Morgan"/>
+  <img src="./flagships/banner.svg" width="100%" alt="Dequan Morgan"/>
 </div>
 
 <br>
@@ -40,7 +40,7 @@ Cloud Ecosystem
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/titan-x.svg" width="100%" alt="TITAN X"/>
+<img src="./flagships/titan-x.svg" width="100%" alt="TITAN X"/>
 <h3>TITAN X</h3>
 AI-powered cloud security command center integrating AWS security telemetry and interactive threat visualization.
 <br><br>
@@ -49,7 +49,7 @@ AI-powered cloud security command center integrating AWS security telemetry and 
 <sub>WORKING PROTOTYPE</sub>
 </td>
 <td width="50%" valign="top">
-<img src="./assets/oncoomics.svg" width="100%" alt="OncoOmics"/>
+<img src="./flagships/oncoomics.svg" width="100%" alt="OncoOmics"/>
 <h3>OncoOmics</h3>
 Breast cancer computational research using TCGA-BRCA RNA sequencing data and genomic analysis workflows.
 <br><br>
@@ -60,7 +60,7 @@ Breast cancer computational research using TCGA-BRCA RNA sequencing data and gen
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/petro-x.svg" width="100%" alt="PETRO-X"/>
+<img src="./flagships/petro-x.svg" width="100%" alt="PETRO-X"/>
 <h3>PETRO-X</h3>
 Industrial intelligence project exploring digital oilfield operations, predictive analytics and equipment monitoring.
 <br><br>
@@ -69,7 +69,7 @@ Industrial intelligence project exploring digital oilfield operations, predictiv
 <sub>DESIGN & DEVELOPMENT</sub>
 </td>
 <td width="50%" valign="top">
-<img src="./assets/aws-devops.svg" width="100%" alt="AWS DevOps"/>
+<img src="./flagships/aws-devops.svg" width="100%" alt="AWS DevOps"/>
 <h3>AWS DevOps</h3>
 Cloud engineering portfolio focused on infrastructure, deployment automation and containerized applications.
 <br><br>
