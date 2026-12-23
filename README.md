@@ -40,18 +40,18 @@ Cloud Ecosystem
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./flagships/titan-x.svg" width="100%" alt="TITAN X"/>
-<h3>TITAN X</h3>
-AI-powered cloud security command center integrating AWS security telemetry and interactive threat visualization.
+<a href="https://github.com/Highlifelivvin/TITAN-X"><img src="./flagships/titan-x.svg" width="100%" alt="TITAN X"/></a>
+<h3><a href="https://github.com/Highlifelivvin/TITAN-X">TITAN X</a></h3>
+AI-assisted cloud security command center.
 <br><br>
 <code>AWS</code> <code>GuardDuty</code> <code>React</code>
 <br><br>
 <sub>WORKING PROTOTYPE</sub>
 </td>
 <td width="50%" valign="top">
-<img src="./flagships/oncoomics.svg" width="100%" alt="OncoOmics"/>
-<h3>OncoOmics</h3>
-Breast cancer computational research using TCGA-BRCA RNA sequencing data and genomic analysis workflows.
+<a href="https://github.com/Highlifelivvin/OncoOmics"><img src="./flagships/oncoomics.svg" width="100%" alt="OncoOmics"/></a>
+<h3><a href="https://github.com/Highlifelivvin/OncoOmics">OncoOmics</a></h3>
+Breast cancer transcriptomics and computational biology.
 <br><br>
 <code>Python</code> <code>R</code> <code>TCGA</code>
 <br><br>
@@ -60,22 +60,34 @@ Breast cancer computational research using TCGA-BRCA RNA sequencing data and gen
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="./flagships/petro-x.svg" width="100%" alt="PETRO-X"/>
-<h3>PETRO-X</h3>
-Industrial intelligence project exploring digital oilfield operations, predictive analytics and equipment monitoring.
+<a href="https://github.com/Highlifelivvin/PETRO-X"><img src="./flagships/petro-x.svg" width="100%" alt="PETRO-X"/></a>
+<h3><a href="https://github.com/Highlifelivvin/PETRO-X">PETRO-X</a></h3>
+Industrial intelligence, oilfield analytics and equipment monitoring.
 <br><br>
-<code>Industrial IoT</code> <code>Cloud</code>
+<code>Python</code> <code>Industrial IoT</code> <code>Cloud</code>
 <br><br>
-<sub>DESIGN & DEVELOPMENT</sub>
+<sub>PROTOTYPE &amp; DEVELOPMENT</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Highlifelivvin/AWS-DevOps-Engineering"><img src="./flagships/aws-devops.svg" width="100%" alt="AWS DevOps"/></a>
 <h3><a href="https://github.com/Highlifelivvin/AWS-DevOps-Engineering">AWS DevOps</a></h3>
-Seven hands-on AWS engineering implementations covering cloud infrastructure, Kubernetes, Terraform, secure package management and encryption.
+Seven documented AWS engineering implementations.
 <br><br>
 <code>AWS</code> <code>Terraform</code> <code>EKS</code> <code>Docker</code> <code>KMS</code>
 <br><br>
 <sub>7 DOCUMENTED IMPLEMENTATIONS</sub>
+</td>
+</tr>
+<tr>
+
+<td colspan="2" width="100%" valign="top">
+<a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence"><img src="./flagships/cyber-threat-intelligence.svg" width="100%" alt="Cyber Threat Intelligence"/></a>
+<h3><a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence">Cyber Threat Intelligence</a></h3>
+Threat hunting and security investigations featuring The Assistant and Unauthorized TOR Usage.
+<br><br>
+<code>Threat Hunting</code> <code>Security Analysis</code>
+<br><br>
+<sub>2 DOCUMENTED INVESTIGATIONS</sub>
 </td>
 </tr>
 </table>
