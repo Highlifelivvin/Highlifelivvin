@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#050810"/>
+      <stop offset="1" stop-color="#151333"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6366f1" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#64748b" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#grid)"/>
+  <ellipse cx="950" cy="190" rx="250" ry="180" fill="url(#glow)"/>
+
+  <g fill="none" stroke-width="3">
+    <path d="M950 20 C1150 80 750 140 950 200 S1150 320 950 360" stroke="#22d3ee"/>
+    <path d="M950 20 C750 80 1150 140 950 200 S750 320 950 360" stroke="#a78bfa"/>
+    <g stroke="#818cf8" stroke-opacity=".5">
+      <path d="M895 45H1005 M875 75H1025 M895 105H1005 M925 135H975 M925 165H975 M895 225H1005 M875 255H1025 M895 285H1005 M925 315H975"/>
+    </g>
+  </g>
+
+  <circle cx="950" cy="190" r="140" fill="none" stroke="#818cf8" stroke-opacity=".18" stroke-dasharray="6 12"/>
+
+  <rect x="55" y="45" width="65" height="4" fill="#22d3ee"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="55" y="80" font-size="16" letter-spacing="5" fill="#94a3b8">ENGINEERING &amp; RESEARCH PORTFOLIO</text>
+
+    <text x="50" y="158" font-size="66" font-weight="bold" letter-spacing="5" fill="#f8fafc">DEQUAN</text>
+    <text x="50" y="231" font-size="66" font-weight="bold" letter-spacing="5" fill="#f8fafc">MORGAN</text>
+
+    <text x="55" y="270" font-size="18" letter-spacing="4" fill="#67e8f9">SCIENCE. SYSTEMS. INTELLIGENCE.</text>
+
+    <path d="M55 294H700" stroke="#334155"/>
+
+    <text x="55" y="323" font-size="16" letter-spacing="2" fill="#cbd5e1">BIOINFORMATICS / CLOUD / CYBERSECURITY</text>
+
+    <text x="55" y="351" font-size="12" letter-spacing="3" fill="#64748b">INDEPENDENT PROJECT PORTFOLIO</text>
+  </g>
+</svg>

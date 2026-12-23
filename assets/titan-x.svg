@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="680" height="360" viewBox="0 0 340 180">
+    <defs>
+      <pattern id="grid" width="20" height="20"
+      patternUnits="userSpaceOnUse">
+        <path d="M20 0H0V20" fill="none"
+        stroke="#a78bfa" stroke-opacity=".08"/>
+      </pattern>
+      <radialGradient id="glow">
+        <stop stop-color="#a78bfa" stop-opacity=".15"/>
+        <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="340" height="180" rx="6" fill="#080d18"/>
+    <rect width="340" height="180" fill="url(#grid)"/>
+    <circle cx="275" cy="90" r="75" fill="url(#glow)"/>
+    <g fill="none" stroke="#a78bfa">
+      <circle cx="275" cy="90" r="62" opacity=".15"/>
+      <circle cx="275" cy="90" r="45"
+      opacity=".5" stroke-dasharray="6 5"/>
+      <circle cx="275" cy="90" r="32" opacity=".3"/>
+      <path d="M275 65 L295 74 V92 Q295 107 275 117 Q255 107 255 92 V74 Z M266 90 L273 98 L286 81" stroke-width="2"/>
+    </g>
+    <rect x="18" y="25" width="25" height="3" fill="#a78bfa"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="18" y="44" fill="#94a3b8"
+      font-size="8" letter-spacing="2">PROJECT 01</text>
+      <text x="18" y="88" fill="#a78bfa"
+      font-size="26" font-weight="bold">TITAN X</text>
+      <text x="18" y="109" fill="#cbd5e1"
+      font-size="8" letter-spacing=".8">CLOUD SECURITY &amp; INTELLIGENCE</text>
+      <path d="M18 134 H215" stroke="#334155"/>
+      <text x="18" y="151" fill="#94a3b8"
+      font-size="7" letter-spacing="1">DEQUAN MORGAN / ENGINEERING</text>
+    </g>
+    </svg>
