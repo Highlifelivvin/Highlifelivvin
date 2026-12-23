@@ -69,13 +69,13 @@ Industrial intelligence project exploring digital oilfield operations, predictiv
 <sub>DESIGN & DEVELOPMENT</sub>
 </td>
 <td width="50%" valign="top">
-<img src="./flagships/aws-devops.svg" width="100%" alt="AWS DevOps"/>
-<h3>AWS DevOps</h3>
-Cloud engineering portfolio focused on infrastructure, deployment automation and containerized applications.
+<a href="https://github.com/Highlifelivvin/AWS-DevOps-Engineering"><img src="./flagships/aws-devops.svg" width="100%" alt="AWS DevOps"/></a>
+<h3><a href="https://github.com/Highlifelivvin/AWS-DevOps-Engineering">AWS DevOps</a></h3>
+Seven hands-on AWS engineering implementations covering cloud infrastructure, Kubernetes, Terraform, secure package management and encryption.
 <br><br>
-<code>AWS</code> <code>Docker</code> <code>CI/CD</code>
+<code>AWS</code> <code>Terraform</code> <code>EKS</code> <code>Docker</code> <code>KMS</code>
 <br><br>
-<sub>PORTFOLIO PREPARATION</sub>
+<sub>7 DOCUMENTED IMPLEMENTATIONS</sub>
 </td>
 </tr>
 </table>
