@@ -17,7 +17,7 @@ Focused on developing secure cloud-native systems, exploring biological data, an
 <table>
 <tr>
 <td align="center" width="33%">
-<h2>04</h2>
+<h2>05</h2>
 Flagship Projects
 </td>
 <td align="center" width="33%">
@@ -25,7 +25,7 @@ Flagship Projects
 Technical Domains
 </td>
 <td align="center" width="33%">
-<h2>AWS</h2>
+<h2>AWS + Azure</h2>
 Cloud Ecosystem
 </td>
 </tr>
