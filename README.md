@@ -113,7 +113,7 @@ Threat hunting and security investigations featuring The Assistant and Unauthori
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,python,r,linux,docker,kubernetes,terraform,git,github,react,bash&theme=dark&perline=11" alt="Technical stack"/>
+<img src="https://skillicons.dev/icons?i=aws,azure,python,r,linux,docker,kubernetes,terraform,git,github,react,bash&theme=dark&perline=11" alt="Technical stack"/>
 
 </div>
 
