@@ -44,7 +44,7 @@ Cloud Ecosystem
 <h3><a href="https://github.com/Highlifelivvin/TITAN-X">TITAN X</a></h3>
 AI-assisted cloud security command center.
 <br><br>
-<code>AWS</code> <code>GuardDuty</code> <code>React</code>
+<img src="./flagships/badges/titan-x-aws.svg" alt="AWS" height="24"/> <img src="./flagships/badges/titan-x-guardduty.svg" alt="GuardDuty" height="24"/> <img src="./flagships/badges/titan-x-react.svg" alt="React" height="24"/>
 <br><br>
 <sub>WORKING PROTOTYPE</sub>
 </td>
@@ -53,7 +53,7 @@ AI-assisted cloud security command center.
 <h3><a href="https://github.com/Highlifelivvin/OncoOmics">OncoOmics</a></h3>
 Breast cancer transcriptomics and computational biology.
 <br><br>
-<code>Python</code> <code>R</code> <code>TCGA</code>
+<img src="./flagships/badges/oncoomics-python.svg" alt="Python" height="24"/> <img src="./flagships/badges/oncoomics-r.svg" alt="R" height="24"/> <img src="./flagships/badges/oncoomics-tcga.svg" alt="TCGA" height="24"/>
 <br><br>
 <sub>RESEARCH IN DEVELOPMENT</sub>
 </td>
@@ -64,7 +64,7 @@ Breast cancer transcriptomics and computational biology.
 <h3><a href="https://github.com/Highlifelivvin/PETRO-X">PETRO-X</a></h3>
 Industrial intelligence, oilfield analytics and equipment monitoring.
 <br><br>
-<code>Python</code> <code>Industrial IoT</code> <code>Cloud</code>
+<img src="./flagships/badges/petro-x-python.svg" alt="Python" height="24"/> <img src="./flagships/badges/petro-x-industrial-iot.svg" alt="Industrial IoT" height="24"/> <img src="./flagships/badges/petro-x-cloud.svg" alt="Cloud" height="24"/>
 <br><br>
 <sub>PROTOTYPE &amp; DEVELOPMENT</sub>
 </td>
@@ -73,7 +73,7 @@ Industrial intelligence, oilfield analytics and equipment monitoring.
 <h3><a href="https://github.com/Highlifelivvin/AWS-DevOps-Engineering">AWS DevOps</a></h3>
 Seven documented AWS engineering implementations.
 <br><br>
-<code>AWS</code> <code>Terraform</code> <code>EKS</code> <code>Docker</code> <code>KMS</code>
+<img src="./flagships/badges/aws-devops-aws.svg" alt="AWS" height="24"/> <img src="./flagships/badges/aws-devops-terraform.svg" alt="Terraform" height="24"/> <img src="./flagships/badges/aws-devops-eks.svg" alt="EKS" height="24"/> <img src="./flagships/badges/aws-devops-docker.svg" alt="Docker" height="24"/> <img src="./flagships/badges/aws-devops-kms.svg" alt="KMS" height="24"/>
 <br><br>
 <sub>7 DOCUMENTED IMPLEMENTATIONS</sub>
 </td>
@@ -85,7 +85,7 @@ Seven documented AWS engineering implementations.
 <h3><a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence">Cyber Threat Intelligence</a></h3>
 Azure-based threat hunting, endpoint detection, security telemetry analysis and incident investigations.
 <br><br>
-<code>Azure</code> <code>Azure VMs</code> <code>Microsoft Defender for Endpoint</code> <code>KQL</code> <code>EDR</code> <code>Threat Hunting</code>
+<img src="./flagships/badges/cyber-threat-azure.svg" alt="Azure" height="24"/> <img src="./flagships/badges/cyber-threat-azure-vms.svg" alt="Azure VMs" height="24"/> <img src="./flagships/badges/cyber-threat-microsoft-defender-for-endpoint.svg" alt="Microsoft Defender for Endpoint" height="24"/> <img src="./flagships/badges/cyber-threat-kql.svg" alt="KQL" height="24"/> <img src="./flagships/badges/cyber-threat-edr.svg" alt="EDR" height="24"/> <img src="./flagships/badges/cyber-threat-threat-hunting.svg" alt="Threat Hunting" height="24"/>
 <br><br>
 <sub>2 DOCUMENTED INVESTIGATIONS</sub>
 </td>
