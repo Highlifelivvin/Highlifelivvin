@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M35 0H0V35" stroke="#7f1d1d" opacity=".3" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="200" rx="12" fill="#090f19"/>
+  <rect width="900" height="200" fill="url(#grid)"/>
+  <rect x="35" y="25" width="45" height="4" fill="#ef4444"/>
+  <text x="35" y="50" fill="#94a3b8" font-family="Arial" font-size="12" letter-spacing="4">PROJECT 05</text>
+  <text x="35" y="95" fill="#f87171" font-family="Arial" font-size="34" font-weight="bold">CYBER THREAT INTELLIGENCE</text>
+  <text x="35" y="125" fill="#cbd5e1" font-family="Arial" font-size="15" letter-spacing="2">THREAT HUNTING / INVESTIGATIONS</text>
+  <path d="M35 150H620" stroke="#334155"/>
+  <text x="35" y="175" fill="#94a3b8" font-family="Arial" font-size="12" letter-spacing="2">DEQUAN MORGAN / ENGINEERING</text>
+  <g transform="translate(785 100)">
+    <circle r="80" fill="none" stroke="#ef4444" opacity=".3"/>
+    <circle r="60" fill="none" stroke="#ef4444" opacity=".5" stroke-dasharray="8 5"/>
+    <circle r="40" fill="none" stroke="#ef4444" opacity=".4"/>
+    <circle r="20" fill="none" stroke="#ef4444" opacity=".4"/>
+    <path d="M-80 0H80 M0-80V80" stroke="#ef4444" opacity=".3"/>
+    <path d="M0 0L0-80 A80 80 0 0 1 69-40Z" fill="#ef4444" opacity=".2"/>
+    <path d="M0 0L69-40" stroke="#f87171" stroke-width="2"/>
+    <circle cx="42" cy="-25" r="5" fill="#f87171"/>
+    <circle cx="-35" cy="20" r="4" fill="#ef4444"/>
+    <circle cx="15" cy="40" r="3" fill="#ef4444"/>
+  </g>
+</svg>

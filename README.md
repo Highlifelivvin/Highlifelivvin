@@ -80,8 +80,8 @@ Seven documented AWS engineering implementations.
 </tr>
 <tr>
 
-<td width="50%" valign="top">
-<a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence"><img src="./flagships/cyber-threat-intelligence.svg" width="100%" alt="Cyber Threat Intelligence"/></a>
+<td colspan="2" width="100%" valign="top">
+<a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence"><img src="./flagships/cyber-threat-wide.svg" width="100%" alt="Cyber Threat Intelligence"/></a>
 <h3><a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence">Cyber Threat Intelligence</a></h3>
 Threat hunting and security investigations featuring The Assistant and Unauthorized TOR Usage.
 <br><br>
@@ -89,7 +89,6 @@ Threat hunting and security investigations featuring The Assistant and Unauthori
 <br><br>
 <sub>2 DOCUMENTED INVESTIGATIONS</sub>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
