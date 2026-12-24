@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./flagships/banner.svg" width="100%" alt="Dequan Morgan"/>
+  <img src="./flagships/portfolio-banner.png" width="100%" alt="Dequan Morgan"/>
 </div>
 
 <br>
