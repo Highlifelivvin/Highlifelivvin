@@ -83,9 +83,9 @@ Seven documented AWS engineering implementations.
 <td colspan="2" width="100%" valign="top">
 <a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence"><img src="./flagships/cyber-threat-wide.svg" width="100%" alt="Cyber Threat Intelligence"/></a>
 <h3><a href="https://github.com/Highlifelivvin/Cyber-Threat-Intelligence">Cyber Threat Intelligence</a></h3>
-Threat hunting and security investigations featuring The Assistant and Unauthorized TOR Usage.
+Azure-based threat hunting, endpoint detection, security telemetry analysis and incident investigations.
 <br><br>
-<code>Threat Hunting</code> <code>Security Analysis</code>
+<code>Azure</code> <code>Azure VMs</code> <code>Microsoft Defender for Endpoint</code> <code>KQL</code> <code>EDR</code> <code>Threat Hunting</code>
 <br><br>
 <sub>2 DOCUMENTED INVESTIGATIONS</sub>
 </td>
